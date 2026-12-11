@@ -3,8 +3,7 @@
 An AI-powered agent built with **NestJS, Groq, and MySQL**. The system uses an LLM to understand user requests, select relevant skills, execute tools, and maintain conversation history through persistent memory.
 
 ## Architecture
-
-![AI Agent Architecture](./images/mermaid-diagram.png)
+<img src="./images/mermaid-diagram.png" alt="AI Agent Architecture" width="400">
 
 ## Key Components
 
